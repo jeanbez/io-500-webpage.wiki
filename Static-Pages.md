@@ -4,5 +4,9 @@ If you want to create a new static page for the website, i.e., a page that does 
 * Normally the new page will be accessible only at `/pages/display/new-page`. To ensure the `/new-page` URL works for the new page you need to create a routing rule in `config/routes.php` according to the example:
 
 ```
-$builder->connect('/new-page', ['controller' => 'Pages', 'action' => 'display', 'new-page']);
+$builder->connect('/new-page', [
+   'controller' => 'Pages',
+   'action' => 'display',
+   'new-page'
+]);
 ```
