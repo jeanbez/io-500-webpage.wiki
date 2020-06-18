@@ -1,0 +1,1 @@
+In CakePHP all CSS, JS, fonts, and additional files used by the web application are stored in `/webroot`.
